@@ -1,0 +1,15 @@
+body{margin:0;font-family:Arial}
+nav{display:flex;justify-content:space-between;padding:15px 40px;background:#2e7d32;color:white}
+nav ul{display:flex;gap:20px;list-style:none}
+nav a{color:white;text-decoration:none}
+.hero{display:flex;justify-content:space-between;padding:50px}
+.profile{width:250px;border-radius:15px}
+.btn{background:#43a047;color:white;padding:10px;margin:5px;display:inline-block;text-decoration:none;border-radius:5px}
+.btn:hover{background:#1b5e20}
+.projects{display:flex;gap:20px;justify-content:center;padding:40px}
+.card{width:300px;background:white;padding:10px;border-radius:10px;box-shadow:0 5px 10px rgba(0,0,0,0.1)}
+.card:hover{transform:scale(1.05)}
+.card img{width:100%}
+.cv{text-align:center;padding:40px}
+iframe{width:90%;height:400px}
+#contact{text-align:center;padding:30px;background:#f4f9f4}
